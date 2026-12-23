@@ -2,25 +2,21 @@
   <img src="Gemini_Generated_Image_v5u0n6v5u0n6v5u0.png" />
 </p>
 
-## Hi! I’m Christian Estrada, a passionate software developer from Chihuahua, Mexico
+## Hi! I’m Christian Estrada, a full-stack developer from Chihuahua, Mexico
 
 
-I enjoy creating meaningful and scalable applications using technologies like C#, C++, React, and Node.js. I’m currently expanding my skills in Web3 and cloud environments such as AWS
+I enjoy taking products from idea to launch with TypeScript, React, Next.js, Node.js and Supabase, and building AI into them when it solves a real problem. I’m the founder of CotiEstima, an AI-powered quoting platform, and of Kavo, a custom software studio
 
-I’ve participated in hackathons with NASA, MIT, AWS, and ETH Mty, where I’ve learned to work in teams and build creative, real-world solutions
+I lead INNOVA, a tech community of 350+ members, and organized two editions of INNOVATHON. I’ve also competed in hackathons like NASA Space Apps, MIT-iCaTech, hack@latam and ETHMexico Monterrey, where I’ve learned to work in teams and ship creative, real-world solutions under pressure
 
-Always open to collaboration and new challenges that push my limits as a developer 
+Always open to collaboration, full-time opportunities and new challenges that push my limits as a developer
 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,vite,tailwind,nodejs,flutter,cs,supabase,firebase,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,nodejs,express,supabase,postgres,mysql,firebase,prisma,git,linux,figma,vercel,rust,unity,cs&theme=dark&perline=10" />
 </p>
 
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=christianestrada1102&bg_color=0d1117&color=c992e3&line=a951d2&point=ffffff&area=true&hide_border=true" />
-</p>
 
 <div align="center">
 
