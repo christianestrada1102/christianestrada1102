@@ -5,7 +5,7 @@
 ## Hi! I’m Christian Estrada, a full-stack developer from Chihuahua, Mexico
 
 
-I enjoy taking products from idea to launch with TypeScript, React, Next.js, Node.js and Supabase, and building AI into them when it solves a real problem. I’m the founder of CotiEstima, an AI-powered quoting platform, and of Kavo, a custom software studio
+I enjoy taking products from idea to launch with TypeScript, React, Next.js, Node.js and Supabase, and building AI into them when it solves a real problem. I’m the founder of [CotiEstima](https://cotiestima.xyz), an AI-powered platform that helps freelancers and suppliers quote their work, and the creator of [Mi Linux](https://milinux.app), an AI assistant that guides Spanish speakers through setting up Linux
 
 I lead INNOVA, a tech community of 350+ members, and organized two editions of INNOVATHON. I’ve also competed in hackathons like NASA Space Apps, MIT-iCaTech, hack@latam and ETHMexico Monterrey, where I’ve learned to work in teams and ship creative, real-world solutions under pressure
 
