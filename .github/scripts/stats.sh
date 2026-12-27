@@ -28,6 +28,7 @@ LINKS="links=LinkedIn=https://www.linkedin.com/in/christian-estrada-a59130386/, 
 get current "name=</> CodeByNas"
 get dock:stack-1 "stack=typescript, javascript, react, next.js, vite, tailwind, node.js, express, supabase, postgresql"
 get dock:stack-2 "stack=mysql, firebase, prisma, git, linux, figma, vercel, rust, unity, c#"
+get dock:stack-3 "stack=luau, bash, python, blender, tauri, astro, three.js, docker, redis, stripe"
 get brackets:title-stack "text=Tech Stack"
 get brackets:title-portfolio "text=Portfolio Preview"
 get drum

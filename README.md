@@ -14,7 +14,7 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="stats/title-stack-light.svg"><img src="stats/title-stack.svg" alt="Tech Stack" width="290"></picture></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="stats/stack-1-light.svg"><img src="stats/stack-1.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Node.js, Express, Supabase and PostgreSQL" width="440" align="top"></picture><br><picture><source media="(prefers-color-scheme: light)" srcset="stats/stack-2-light.svg"><img src="stats/stack-2.svg" alt="MySQL, Firebase, Prisma, Git, Linux, Figma, Vercel, Rust, Unity and C#" width="440" align="top"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/stack-1-light.svg"><img src="stats/stack-1.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Node.js, Express, Supabase and PostgreSQL" width="440" align="top"></picture><br><picture><source media="(prefers-color-scheme: light)" srcset="stats/stack-2-light.svg"><img src="stats/stack-2.svg" alt="MySQL, Firebase, Prisma, Git, Linux, Figma, Vercel, Rust, Unity and C#" width="440" align="top"></picture><br><picture><source media="(prefers-color-scheme: light)" srcset="stats/stack-3-light.svg"><img src="stats/stack-3.svg" alt="Luau, Bash, Python, Blender, Tauri, Astro, Three.js, Docker, Redis and Stripe" width="440" align="top"></picture>
 </p>
 
 
