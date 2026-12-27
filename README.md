@@ -30,7 +30,7 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="stats/title-portfolio-light.svg"><img src="stats/title-portfolio.svg" alt="Portfolio Preview" width="290"></picture></p>
 
 <p align="center">
-  <a href="https://portafolio-seven-iota-56.vercel.app/"><img src="portfolio.svg" alt="My portfolio: home, awards and projects" width="600"></a>
+  <a href="https://portafolio-seven-iota-56.vercel.app/"><img src="portfolio.avif" alt="A visit to my portfolio: home, about, awards, projects and contact" width="100%"></a>
 </p>
 
 <p align="center">
