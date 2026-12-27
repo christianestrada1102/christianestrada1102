@@ -16,7 +16,9 @@ get() {
         # Every logo in the color of the text, not in the color of each network
         icon-*) sed -i -E "s/(<path [^>]*fill=\")#[0-9a-fA-F]{6}/\1$([ $mode = light ] && echo '#1f2328' || echo '#f0f6fc')/" new.svg ;;
         # The name alone: without the username repeated below, and centered
-        current) perl -0pi -e 's/<g transform="translate\([^"]*scale\(0\.026[^"]*"[^>]*>.*?<\/g>//s; s/(<g transform="translate\([0-9.]+ )207(\) scale\(0\.1\))/${1}221$2/' new.svg ;;
+        current) perl -0pi -e 's/<g transform="translate\([^"]*scale\(0\.026[^"]*"[^>]*>.*?<\/g>//s; s/(<g transform="translate\([0-9.]+ )207(\) scale\(0\.1\))/${1}221$2/' new.svg
+          # Its lines take the colors of the top languages: keep them purple and blue whichever is first
+          perl -pi -e 's/#(?!(?:c794e4|ab53d4|73408f|7355dd|3178c6|686d73|a5a7a9|f0f6fc|1f2328|0d1117|ffffff)\b)[0-9a-f]{6}\b/#3178c6/gi' new.svg ;;
         # Only the icons: no bar behind, no movement, cut to their edges, and black or white ones visible on both themes
         dock) sed -i -E -e 's/<rect x="57" y="57" width="886"[^>]*>//' -e 's/<g class="i"[^>]*>/<g>/g' -e 's/fill="#000000"/fill="#24292f"/g' -e 's/(rx="17.28" fill=")#ffffff("\/><path [^>]*fill=")#[0-9a-f]{6}/\1#24292f\2#ffffff/g' -e '1s/viewBox="0 0 1000 168" width="1000" height="168"/viewBox="77 63 846 86" width="846" height="86"/' new.svg ;;
       esac
