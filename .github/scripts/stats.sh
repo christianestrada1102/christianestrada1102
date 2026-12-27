@@ -13,8 +13,8 @@ get() {
     out="stats/$file$([ $mode = light ] && echo -light).svg"
     if curl -fsSG --retry 3 --max-time 60 "$SITE/$piece.svg" --data-urlencode "accent=$ACCENT" --data-urlencode "frame=no" --data-urlencode "mode=$mode" ${args[@]+"${args[@]}"} -o new.svg && [ "$(head -c 4 new.svg)" = "<svg" ]; then
       case $piece in
-        # Every network in the same neutral tone, without the line below
-        button-*) sed -i -E -e 's/(<rect width="48" height="[0-9.]+" fill=")#[0-9a-fA-F]{6}/\1#24292f/' -e 's/<rect class="u"[^>]*>//' new.svg ;;
+        # Every logo in the color of the text, not in the color of each network
+        icon-*) sed -i -E "s/(<path [^>]*fill=\")#[0-9a-fA-F]{6}/\1$([ $mode = light ] && echo '#1f2328' || echo '#f0f6fc')/" new.svg ;;
         # The name alone: without the username repeated below, and centered
         current) perl -0pi -e 's/<g transform="translate\([^"]*scale\(0\.026[^"]*"[^>]*>.*?<\/g>//s; s/(<g transform="translate\([0-9.]+ )207(\) scale\(0\.1\))/${1}221$2/' new.svg ;;
         # Only the icons: no bar behind, no movement, cut to their edges, and black or white ones visible on both themes
@@ -30,8 +30,8 @@ get dock:stack-1 "stack=typescript, javascript, react, next.js, vite, tailwind, 
 get dock:stack-2 "stack=mysql, firebase, prisma, git, linux, figma, vercel, rust, unity, c#"
 get overview
 get languages
-get button-linkedin "$LINKS"
-get button-x "$LINKS"
-get button-instagram "$LINKS"
+get icon-linkedin "$LINKS"
+get icon-x "$LINKS"
+get icon-instagram "$LINKS"
 get parade
 [ $failed -eq 0 ]
