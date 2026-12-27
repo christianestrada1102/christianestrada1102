@@ -14,7 +14,7 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,nodejs,express,supabase,postgres,mysql,firebase,prisma,git,linux,figma,vercel,rust,unity,cs&theme=dark&perline=10" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/stickers-light.svg"><img src="stats/stickers.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Node.js, Express, Supabase, PostgreSQL, MySQL, Firebase, Prisma, Git, Linux, Figma, Vercel, Rust, Unity and C#" width="420"></picture>
 </p>
 
 
