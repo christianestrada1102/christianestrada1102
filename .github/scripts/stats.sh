@@ -43,5 +43,5 @@ get ring
 get icon-linkedin "$LINKS"
 get icon-x "$LINKS"
 get icon-instagram "$LINKS"
-get parade
+get parade "agents=claude, codex, cursor"
 [ $failed -eq 0 ]
