@@ -21,9 +21,11 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 <br>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="stats/blocks-light.svg"><img src="stats/blocks.svg" alt="My most used languages" width="46%"></picture>&nbsp;&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="stats/months-light.svg"><img src="stats/months.svg" alt="Contributions in each month" width="46%"></picture><br><br>
-  <picture><source media="(prefers-color-scheme: light)" srcset="stats/mix-light.svg"><img src="stats/mix.svg" alt="Commits, pull requests, new repositories and private work" width="70%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/overview-light.svg"><img src="stats/overview.svg" alt="Contributions, active days and streaks in the last year" width="554"></picture><br><br>
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/languages-light.svg"><img src="stats/languages.svg" alt="My most used languages" width="554"></picture>
 </p>
+
+<br>
 
 ## Portfolio Preview
 
