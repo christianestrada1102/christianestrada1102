@@ -19,8 +19,12 @@ get() {
         current) perl -0pi -e 's/<g transform="translate\([^"]*scale\(0\.026[^"]*"[^>]*>.*?<\/g>//s; s/(<g transform="translate\([0-9.]+ )207(\) scale\(0\.1\))/${1}221$2/' new.svg
           # Its lines take the colors of the top languages: keep them purple and blue whichever is first
           perl -pi -e 's/#(?!(?:c794e4|ab53d4|73408f|7355dd|3178c6|686d73|a5a7a9|f0f6fc|1f2328|0d1117|ffffff)\b)[0-9a-f]{6}\b/#3178c6/gi' new.svg ;;
-        # Only the icons: no bar behind, no movement, cut to their edges, and black or white ones visible on both themes
-        dock) sed -i -E -e 's/<rect x="57" y="57" width="886"[^>]*>//' -e 's/<g class="i"[^>]*>/<g>/g' -e 's/fill="#000000"/fill="#24292f"/g' -e 's/(rx="17.28" fill=")#ffffff("\/><path [^>]*fill=")#[0-9a-f]{6}/\1#24292f\2#ffffff/g' -e '1s/viewBox="0 0 1000 168" width="1000" height="168"/viewBox="77 63 846 86" width="846" height="86"/' new.svg ;;
+        # Only the icons, like the links: no bar behind, no movement, and every logo in one color
+        dock) local tile='#191e24' line='#34383e' logo='#f0f6fc'; [ $mode = light ] && tile='#f5f5f5' line='#d9dadb' logo='#1f2328'
+          sed -i -E -e 's/<rect x="57" y="57" width="886"[^>]*>//' -e 's/<g class="i"[^>]*>/<g>/g' -e "s/(rx=\"17.28\" fill=\")#[0-9a-fA-F]{6}(\"\/><(path|g) [^>]*fill=\")#[0-9a-fA-F]{6}/\1$tile\" stroke=\"$line\" stroke-width=\"2\2$logo/g" -e '1s/viewBox="0 0 1000 168" width="1000" height="168"/viewBox="76 63 848 86" width="848" height="86"/' new.svg ;;
+        ring) perl -pi .github/scripts/purple.pl new.svg ;;
+        # Claude in the same purple as the rest
+        parade) sed -i "s/#d97757/#$ACCENT/gI" new.svg ;;
       esac
       mv new.svg "$out"
     else echo "Kept the last version of $out"; rm -f new.svg; failed=$((failed + 1)); fi
