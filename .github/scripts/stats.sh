@@ -20,7 +20,7 @@ get() {
 }
 LINKS="links=LinkedIn=https://www.linkedin.com/in/christian-estrada-a59130386/, X=https://x.com/CodeByNAS, Instagram=https://www.instagram.com/christian_estrada1102/"
 get assemble "name=CodeByNas"
-get marquee "stack=typescript, javascript, react, next.js, vite, tailwind, node.js, express, supabase, postgresql, mysql, firebase, prisma, git, linux, figma, vercel, rust, unity, c#"
+get stickers "stack=typescript, javascript, react, next.js, vite, tailwind, node.js, express, supabase, postgresql, mysql, firebase, prisma, git, linux, figma, vercel, rust, unity, c#"
 get shooter "name=CodeByNas"
 get current "name=Portfolio" "text=See what I have built"
 get icon-linkedin "$LINKS"
