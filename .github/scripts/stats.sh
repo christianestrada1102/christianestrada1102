@@ -23,7 +23,7 @@ get() {
         dock) local tile='#191e24' line='#34383e' logo='#f0f6fc'; [ $mode = light ] && tile='#f5f5f5' line='#d9dadb' logo='#1f2328'
           sed -i -E -e 's/<rect x="57" y="57" width="886"[^>]*>//' -e 's/<g class="i"[^>]*>/<g>/g' -e "s/(rx=\"17.28\" fill=\")#[0-9a-fA-F]{6}(\"\/><(path|g) [^>]*fill=\")#[0-9a-fA-F]{6}/\1$tile\" stroke=\"$line\" stroke-width=\"2\2$logo/g" -e '1s/viewBox="0 0 1000 168" width="1000" height="168"/viewBox="76 63 848 86" width="848" height="86"/' new.svg ;;
         ring) perl -pi .github/scripts/purple.pl new.svg ;;
-        # Three Claudes in white like the logos (gray on a light page, so their eyes are seen)
+        # Claude in white like the logos (gray on a light page, so their eyes are seen)
         parade) sed -i "s/#d97757/$([ $mode = light ] && echo '#a5a7a9' || echo '#f0f6fc')/gI" new.svg; perl -0pi .github/scripts/parade.pl new.svg; LIGHT=$([ $mode = light ] && echo 1 || true) perl -0pi .github/scripts/luna.pl new.svg ;;
       esac
       mv new.svg "$out"

@@ -1,4 +1,4 @@
-# Luna, a white cat, walks in front of the three Claudes, and Lin, the penguin of Mi Linux, behind them. perl -0pi luna.pl file.svg   (LIGHT=1 for the light page: she gets a gray outline)
+# Luna, a white cat, walks in front of Claude, and Lin, the penguin of Mi Linux, behind. perl -0pi luna.pl file.svg   (LIGHT=1 for the light page: she gets a gray outline)
 my @cat = (
   '............#.......#...',
   '............##.....##...',
@@ -41,8 +41,8 @@ my %f = (k => $ENV{LIGHT} ? '#3a3f45' : '#5e6369', w => $white, e => $eye, b => 
 for my $y (0 .. $#lin) { my $r = $y + 5; while ($lin[$y] =~ /([kweb])\1*/g) { my ($c, $w, $x) = ($1, length $&, $-[0]); $l{$c} .= "M$x ${r}h${w}v1.1h-${w}z" } }
 my $ball = $ENV{LIGHT} ? $gray : $white;
 my $feet = join '', map { my ($x, $t) = @$_; qq{<g class="lg" style="animation-delay:${t}s"><path d="M$x 16h3v2h-3z" fill="$gray"/></g>} } [4, -.05], [10, -.41];
-my $lin = qq{<g transform="translate(-118 96)"><g transform="scale(2.8333) translate(-8.5 -18)">$feet<g class="ln"><g class="la"><path d="M8 3h1v2h-1zM9 1h1v2h-1z" fill="$gray"/><path d="M10 -3h2v4h-2zM9 -2h4v2h-4z" fill="$ball"/></g>} . join('', map { qq{<path d="$l{$_}" fill="$f{$_}"/>} } qw(k w b e)) . '</g></g></g>';
-s{(<g class="pd" style="transform:translateX\(374px\)">)}{$1$luna$lin};
+my $lin = qq{<g transform="translate(134 96)"><g transform="scale(2.8333) translate(-8.5 -18)">$feet<g class="ln"><g class="la"><path d="M8 3h1v2h-1zM9 1h1v2h-1z" fill="$gray"/><path d="M10 -3h2v4h-2zM9 -2h4v2h-4z" fill="$ball"/></g>} . join('', map { qq{<path d="$l{$_}" fill="$f{$_}"/>} } qw(k w b e)) . '</g></g></g>';
+s{(<g class="pd" style="transform:translateX\()374(px\)">)}{${1}242$2$luna$lin};
 # A longer line needs a longer way in and out
-s|\.pd\{animation:pd 19\.6s linear -8\.23s infinite\}\@keyframes pd\{from\{transform:translateX\(-332px\)\}to\{transform:translateX\(1080px\)\}|.lt{transform-box:fill-box;transform-origin:100% 100%;animation:lt 1.3s ease-in-out infinite alternate}\@keyframes lt{from{transform:rotate(-7deg)}to{transform:rotate(11deg)}}.ln{transform-origin:8.5px 18px;animation:ln .36s ease-in-out infinite alternate}\@keyframes ln{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}.la{transform-origin:8.5px 5px;animation:la .72s ease-in-out -.2s infinite alternate}\@keyframes la{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}.pd{animation:pd 22.8s linear -11.4s infinite}\@keyframes pd{from{transform:translateX(-450px)}to{transform:translateX(1200px)}|;
-s{Three Claudes walking}{Luna the white cat, three Claudes and Lin the penguin walking};
+s|\.pd\{animation:pd 19\.6s linear -8\.23s infinite\}\@keyframes pd\{from\{transform:translateX\(-332px\)\}to\{transform:translateX\(1080px\)\}|.lt{transform-box:fill-box;transform-origin:100% 100%;animation:lt 1.3s ease-in-out infinite alternate}\@keyframes lt{from{transform:rotate(-7deg)}to{transform:rotate(11deg)}}.ln{transform-origin:8.5px 18px;animation:ln .36s ease-in-out infinite alternate}\@keyframes ln{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}.la{transform-origin:8.5px 5px;animation:la .72s ease-in-out -.2s infinite alternate}\@keyframes la{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}.pd{animation:pd 18.4s linear -9.2s infinite}\@keyframes pd{from{transform:translateX(-420px)}to{transform:translateX(920px)}|;
+s{Claude walking}{Luna the white cat, Claude and Lin the penguin walking};
