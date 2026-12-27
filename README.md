@@ -29,7 +29,9 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="stats/title-portfolio-light.svg"><img src="stats/title-portfolio.svg" alt="Portfolio Preview" width="290"></picture></p>
 
-[![Portfolio Preview](./Portfolio.png)](https://portafolio-seven-iota-56.vercel.app/)
+<p align="center">
+  <a href="https://portafolio-seven-iota-56.vercel.app/"><img src="portfolio.svg" alt="My portfolio: home, awards and projects" width="600"></a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/christian-estrada-a59130386/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/icon-linkedin-light.svg"><img src="stats/icon-linkedin.svg" alt="LinkedIn" width="40"></picture></a>&nbsp;&nbsp;<a href="https://x.com/CodeByNAS"><picture><source media="(prefers-color-scheme: light)" srcset="stats/icon-x-light.svg"><img src="stats/icon-x.svg" alt="X" width="40"></picture></a>&nbsp;&nbsp;<a href="https://www.instagram.com/christian_estrada1102/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/icon-instagram-light.svg"><img src="stats/icon-instagram.svg" alt="Instagram" width="40"></picture></a>
