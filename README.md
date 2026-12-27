@@ -16,6 +16,10 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 
 <picture><source media="(prefers-color-scheme: light)" srcset="stats/shooter-light.svg"><img src="stats/shooter.svg" alt="A ship clears my year shot by shot" width="100%"></picture>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="stats/projects-light.svg"><img src="stats/projects.svg" alt="Projects" width="34%"></picture>
+
+<p><a href="https://portafolio-seven-iota-56.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/project-portfolio-light.svg"><img src="stats/project-portfolio.svg" alt="Portfolio" width="100%"></picture></a><br><a href="https://cotiestima.xyz"><picture><source media="(prefers-color-scheme: light)" srcset="stats/project-cotiestima-light.svg"><img src="stats/project-cotiestima.svg" alt="CotiEstima" width="100%"></picture></a><br><a href="https://milinux.app"><picture><source media="(prefers-color-scheme: light)" srcset="stats/project-milinux-light.svg"><img src="stats/project-milinux.svg" alt="Mi Linux" width="100%"></picture></a></p>
+
 <p align="center"><a href="https://www.linkedin.com/in/christian-estrada-a59130386/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-linkedin-light.svg"><img src="stats/button-linkedin.svg" alt="LinkedIn" height="38"></picture></a>&nbsp;<a href="https://x.com/CodeByNAS"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-x-light.svg"><img src="stats/button-x.svg" alt="X" height="38"></picture></a>&nbsp;<a href="https://www.instagram.com/christian_estrada1102/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-instagram-light.svg"><img src="stats/button-instagram.svg" alt="Instagram" height="38"></picture></a></p>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="stats/parade-light.svg"><img src="stats/parade.svg" alt="The coding agents I work with, crossing the page" width="100%"></picture>
