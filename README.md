@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Gemini_Generated_Image_v5u0n6v5u0n6v5u0.png" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/assemble-light.svg"><img src="stats/assemble.svg" alt="CodeByNas, written with the squares of my contribution calendar" width="100%"></picture>
 </p>
 
 ## Hi! I’m Christian Estrada, a full-stack developer from Chihuahua, Mexico
@@ -18,19 +18,9 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 </p>
 
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=christianestrada1102&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c992e3&icon_color=a951d2&text_color=ffffff&include_all_commits=true&count_private=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=christianestrada1102&layout=compact&hide_border=true&bg_color=0d1117&title_color=c992e3&text_color=ffffff&langs_count=8" />
-
-
-</div>
-
-
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=christianestrada1102&theme=dark&background=0d1117&ring=c992e3&fire=a951d2&currStreakLabel=c992e3&sideLabels=ffffff&dates=ffffff&hide_border=true&v=3" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/streak-light.svg"><img src="stats/streak.svg" alt="Current and longest streak" width="37%"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="stats/donut-light.svg"><img src="stats/donut.svg" alt="My most used languages" width="37%"></picture><br>
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/rings-light.svg"><img src="stats/rings.svg" alt="Days with work, requests merged, main language and commits after 6 pm" width="70%"></picture>
 </p>
 
 ## Portfolio Preview
@@ -38,7 +28,7 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 [![Portfolio Preview](./Portfolio.png)](https://portafolio-seven-iota-56.vercel.app/)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/christian-estrada-a59130386/"><img src="inkedin.svg" width="36" /></a><a href="https://x.com/CodeByNAS"><img src="x.svg" width="36" /></a><a href="https://www.instagram.com/christian_estrada1102/"><img src="instagram.svg" width="36" /></a>
+  <a href="https://www.linkedin.com/in/christian-estrada-a59130386/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-linkedin-light.svg"><img src="stats/button-linkedin.svg" alt="LinkedIn" height="40"></picture></a> <a href="https://x.com/CodeByNAS"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-x-light.svg"><img src="stats/button-x.svg" alt="X" height="40"></picture></a> <a href="https://www.instagram.com/christian_estrada1102/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-instagram-light.svg"><img src="stats/button-instagram.svg" alt="Instagram" height="40"></picture></a>
 </p>
 
-
+<picture><source media="(prefers-color-scheme: light)" srcset="stats/parade-light.svg"><img src="stats/parade.svg" alt="Claude walking along a line" width="100%"></picture>
