@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="stats/assemble-light.svg"><img src="stats/assemble.svg" alt="CodeByNas, written with the squares of my contribution calendar" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/current-light.svg"><img src="stats/current.svg" alt="CodeByNas" width="100%"></picture>
 </p>
 
 ## Hi! I’m Christian Estrada, a full-stack developer from Chihuahua, Mexico

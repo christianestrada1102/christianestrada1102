@@ -2,7 +2,7 @@
 # Downloads the pieces of the README, already drawn with today's data. A piece that fails keeps its last version
 set -uo pipefail
 SITE=https://git-stats-topaz.vercel.app/christianestrada1102
-ACCENT=a951d2
+ACCENT=ab53d4
 failed=0
 mkdir -p stats
 # piece, or piece:file to save it with another name, then its own options as name=value
@@ -15,13 +15,15 @@ get() {
       case $piece in
         # Every network in the same neutral tone, without the line below
         button-*) sed -i -E -e 's/(<rect width="48" height="[0-9.]+" fill=")#[0-9a-fA-F]{6}/\1#24292f/' -e 's/<rect class="u"[^>]*>//' new.svg ;;
+        # The name alone: without the username repeated below, and centered
+        current) perl -0pi -e 's/<g transform="translate\([^"]*scale\(0\.026[^"]*"[^>]*>.*?<\/g>//s; s/(<g transform="translate\([0-9.]+ )207(\) scale\(0\.1\))/${1}221$2/' new.svg ;;
       esac
       mv new.svg "$out"
     else echo "Kept the last version of $out"; rm -f new.svg; failed=$((failed + 1)); fi
   done
 }
 LINKS="links=LinkedIn=https://www.linkedin.com/in/christian-estrada-a59130386/, X=https://x.com/CodeByNAS, Instagram=https://www.instagram.com/christian_estrada1102/"
-get assemble "name=CodeByNas"
+get current "name=</> CodeByNas"
 get overview
 get languages
 get button-linkedin "$LINKS"
