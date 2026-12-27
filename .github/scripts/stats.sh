@@ -19,10 +19,11 @@ get() {
   done
 }
 LINKS="links=LinkedIn=https://www.linkedin.com/in/christian-estrada-a59130386/, X=https://x.com/CodeByNAS, Instagram=https://www.instagram.com/christian_estrada1102/"
-get assemble "name=CodeByNas"
+get bauhaus "name=CodeByNas" "text=Full-stack developer"
+get city "name=CodeByNas"
 get stickers "stack=typescript, javascript, react, next.js, vite, tailwind, node.js, express, supabase, postgresql, mysql, firebase, prisma, git, linux, figma, vercel, rust, unity, c#"
 get shooter "name=CodeByNas"
-get current "name=Portfolio" "text=See what I have built"
+get services "items=CotiEstima=AI-powered quotes for freelancers and suppliers | Mi Linux=AI assistant that guides Spanish speakers through setting up Linux | HAVEN=Detects online fraud in seconds, made for Latin America | SafeZone=Emergency alerts app, built in 48 hours at MIT-iCaTech | EthMexico=Faster withdrawals from Layer 2, built at ETHMexico Monterrey"
 get icon-linkedin "$LINKS"
 get icon-x "$LINKS"
 get icon-instagram "$LINKS"
