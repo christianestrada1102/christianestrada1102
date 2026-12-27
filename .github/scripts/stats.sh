@@ -24,7 +24,7 @@ get() {
           sed -i -E -e 's/<rect x="57" y="57" width="886"[^>]*>//' -e 's/<g class="i"[^>]*>/<g>/g' -e "s/(rx=\"17.28\" fill=\")#[0-9a-fA-F]{6}(\"\/><(path|g) [^>]*fill=\")#[0-9a-fA-F]{6}/\1$tile\" stroke=\"$line\" stroke-width=\"2\2$logo/g" -e '1s/viewBox="0 0 1000 168" width="1000" height="168"/viewBox="76 63 848 86" width="848" height="86"/' new.svg ;;
         ring) perl -pi .github/scripts/purple.pl new.svg ;;
         # Three Claudes in white like the logos (gray on a light page, so their eyes are seen)
-        parade) sed -i "s/#d97757/$([ $mode = light ] && echo '#a5a7a9' || echo '#f0f6fc')/gI" new.svg; perl -0pi .github/scripts/parade.pl new.svg ;;
+        parade) sed -i "s/#d97757/$([ $mode = light ] && echo '#a5a7a9' || echo '#f0f6fc')/gI" new.svg; perl -0pi .github/scripts/parade.pl new.svg; LIGHT=$([ $mode = light ] && echo 1 || true) perl -0pi .github/scripts/luna.pl new.svg ;;
       esac
       mv new.svg "$out"
     else echo "Kept the last version of $out"; rm -f new.svg; failed=$((failed + 1)); fi
