@@ -23,8 +23,8 @@ get() {
         dock) local tile='#191e24' line='#34383e' logo='#f0f6fc'; [ $mode = light ] && tile='#f5f5f5' line='#d9dadb' logo='#1f2328'
           sed -i -E -e 's/<rect x="57" y="57" width="886"[^>]*>//' -e 's/<g class="i"[^>]*>/<g>/g' -e "s/(rx=\"17.28\" fill=\")#[0-9a-fA-F]{6}(\"\/><(path|g) [^>]*fill=\")#[0-9a-fA-F]{6}/\1$tile\" stroke=\"$line\" stroke-width=\"2\2$logo/g" -e '1s/viewBox="0 0 1000 168" width="1000" height="168"/viewBox="76 63 848 86" width="848" height="86"/' new.svg ;;
         ring) perl -pi .github/scripts/purple.pl new.svg ;;
-        # Claude in the same purple as the rest
-        parade) sed -i "s/#d97757/#$ACCENT/gI" new.svg ;;
+        # Claude in the same purple as the rest, three times
+        parade) sed -i "s/#d97757/#$ACCENT/gI" new.svg; perl -0pi .github/scripts/parade.pl new.svg ;;
       esac
       mv new.svg "$out"
     else echo "Kept the last version of $out"; rm -f new.svg; failed=$((failed + 1)); fi

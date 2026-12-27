@@ -35,4 +35,4 @@ Always open to collaboration, full-time opportunities and new challenges that pu
   <a href="https://www.linkedin.com/in/christian-estrada-a59130386/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/icon-linkedin-light.svg"><img src="stats/icon-linkedin.svg" alt="LinkedIn" width="40"></picture></a>&nbsp;&nbsp;<a href="https://x.com/CodeByNAS"><picture><source media="(prefers-color-scheme: light)" srcset="stats/icon-x-light.svg"><img src="stats/icon-x.svg" alt="X" width="40"></picture></a>&nbsp;&nbsp;<a href="https://www.instagram.com/christian_estrada1102/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/icon-instagram-light.svg"><img src="stats/icon-instagram.svg" alt="Instagram" width="40"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stats/parade-light.svg"><img src="stats/parade.svg" alt="Claude, Codex and Cursor walking along a line" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="stats/parade-light.svg"><img src="stats/parade.svg" alt="Three Claudes walking along a line" width="100%"></picture>
