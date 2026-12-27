@@ -17,6 +17,8 @@ get() {
         button-*) sed -i -E -e 's/(<rect width="48" height="[0-9.]+" fill=")#[0-9a-fA-F]{6}/\1#24292f/' -e 's/<rect class="u"[^>]*>//' new.svg ;;
         # The name alone: without the username repeated below, and centered
         current) perl -0pi -e 's/<g transform="translate\([^"]*scale\(0\.026[^"]*"[^>]*>.*?<\/g>//s; s/(<g transform="translate\([0-9.]+ )207(\) scale\(0\.1\))/${1}221$2/' new.svg ;;
+        # Only the icons: no bar behind, no movement, cut to their edges, and black or white ones visible on both themes
+        dock) sed -i -E -e 's/<rect x="57" y="57" width="886"[^>]*>//' -e 's/<g class="i"[^>]*>/<g>/g' -e 's/fill="#000000"/fill="#24292f"/g' -e 's/(rx="17.28" fill=")#ffffff("\/><path [^>]*fill=")#[0-9a-f]{6}/\1#24292f\2#ffffff/g' -e '1s/viewBox="0 0 1000 168" width="1000" height="168"/viewBox="77 63 846 86" width="846" height="86"/' new.svg ;;
       esac
       mv new.svg "$out"
     else echo "Kept the last version of $out"; rm -f new.svg; failed=$((failed + 1)); fi
@@ -24,7 +26,8 @@ get() {
 }
 LINKS="links=LinkedIn=https://www.linkedin.com/in/christian-estrada-a59130386/, X=https://x.com/CodeByNAS, Instagram=https://www.instagram.com/christian_estrada1102/"
 get current "name=</> CodeByNas"
-get stickers "stack=typescript, javascript, react, next.js, vite, tailwind, node.js, express, supabase, postgresql, mysql, firebase, prisma, git, linux, figma, vercel, rust, unity, c#"
+get dock:stack-1 "stack=typescript, javascript, react, next.js, vite, tailwind, node.js, express, supabase, postgresql"
+get dock:stack-2 "stack=mysql, firebase, prisma, git, linux, figma, vercel, rust, unity, c#"
 get overview
 get languages
 get button-linkedin "$LINKS"
