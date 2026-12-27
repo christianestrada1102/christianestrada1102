@@ -1,8 +1,9 @@
-<picture><source media="(prefers-color-scheme: light)" srcset="stats/assemble-light.svg"><img src="stats/assemble.svg" alt="CodeByNas, written with the squares of my contribution calendar" width="100%"></picture>
+<p align="center">
+  <img src="Gemini_Generated_Image_v5u0n6v5u0n6v5u0.png" />
+</p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stats/hello-light.svg"><img src="stats/hello.svg" alt="Hi, I am Christian Estrada, a full-stack developer from Chihuahua, Mexico" width="88%"></picture>
+## Hi! I’m Christian Estrada, a full-stack developer from Chihuahua, Mexico
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stats/dialogue-light.svg"><img src="stats/dialogue.svg" alt="A video game character that says what I do" width="50%" align="right"></picture>
 
 I enjoy taking products from idea to launch with TypeScript, React, Next.js, Node.js and Supabase, and building AI into them when it solves a real problem. I’m the founder of [CotiEstima](https://cotiestima.xyz), an AI-powered platform that helps freelancers and suppliers quote their work, and the creator of [Mi Linux](https://milinux.app), an AI assistant that guides Spanish speakers through setting up Linux
 
@@ -10,16 +11,34 @@ I lead INNOVA, a tech community of 350+ members, and organized two editions of I
 
 Always open to collaboration, full-time opportunities and new challenges that push my limits as a developer
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stats/scramble-light.svg"><img src="stats/scramble.svg" alt="Tech Stack" width="34%"></picture>
+## Tech Stack
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="stats/stickers-light.svg"><img src="stats/stickers.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind, Node.js, Express, Supabase, PostgreSQL, MySQL, Firebase, Prisma, Git, Linux, Figma, Vercel, Rust, Unity and C#" width="62%"></picture></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,nodejs,express,supabase,postgres,mysql,firebase,prisma,git,linux,figma,vercel,rust,unity,cs&theme=dark&perline=10" />
+</p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stats/shooter-light.svg"><img src="stats/shooter.svg" alt="A ship clears my year shot by shot" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stats/projects-light.svg"><img src="stats/projects.svg" alt="Projects" width="34%"></picture>
+<div align="center">
 
-<p align="center"><a href="https://portafolio-seven-iota-56.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/project-portfolio-light.svg"><img src="stats/project-portfolio.svg" alt="Portfolio" width="49%"></picture></a> <a href="https://cotiestima.xyz"><picture><source media="(prefers-color-scheme: light)" srcset="stats/project-cotiestima-light.svg"><img src="stats/project-cotiestima.svg" alt="CotiEstima" width="49%"></picture></a><br><a href="https://milinux.app"><picture><source media="(prefers-color-scheme: light)" srcset="stats/project-milinux-light.svg"><img src="stats/project-milinux.svg" alt="Mi Linux" width="49%"></picture></a> <a href="https://github.com/christianestrada1102/SafeZone"><picture><source media="(prefers-color-scheme: light)" srcset="stats/project-safezone-light.svg"><img src="stats/project-safezone.svg" alt="SafeZone" width="49%"></picture></a></p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=christianestrada1102&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c992e3&icon_color=a951d2&text_color=ffffff&include_all_commits=true&count_private=true" />
 
-<p align="center"><a href="https://www.linkedin.com/in/christian-estrada-a59130386/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-linkedin-light.svg"><img src="stats/button-linkedin.svg" alt="LinkedIn" height="38"></picture></a>&nbsp;<a href="https://x.com/CodeByNAS"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-x-light.svg"><img src="stats/button-x.svg" alt="X" height="38"></picture></a>&nbsp;<a href="https://www.instagram.com/christian_estrada1102/"><picture><source media="(prefers-color-scheme: light)" srcset="stats/button-instagram-light.svg"><img src="stats/button-instagram.svg" alt="Instagram" height="38"></picture></a></p>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=christianestrada1102&layout=compact&hide_border=true&bg_color=0d1117&title_color=c992e3&text_color=ffffff&langs_count=8" />
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stats/parade-light.svg"><img src="stats/parade.svg" alt="The coding agents I work with, crossing the page" width="100%"></picture>
+
+</div>
+
+
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=christianestrada1102&theme=dark&background=0d1117&ring=c992e3&fire=a951d2&currStreakLabel=c992e3&sideLabels=ffffff&dates=ffffff&hide_border=true&v=3" />
+</p>
+
+## Portfolio Preview
+
+[![Portfolio Preview](./Portfolio.png)](https://portafolio-seven-iota-56.vercel.app/)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/christian-estrada-a59130386/"><img src="inkedin.svg" width="36" /></a><a href="https://x.com/CodeByNAS"><img src="x.svg" width="36" /></a><a href="https://www.instagram.com/christian_estrada1102/"><img src="instagram.svg" width="36" /></a>
+</p>
+
+
