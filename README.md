@@ -11,7 +11,7 @@ I lead INNOVA, a tech community of 350+ members, and organized two editions of I
 
 Always open to collaboration, full-time opportunities and new challenges that push my limits as a developer
 
-## Tech Stack
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="stats/title-stack-light.svg"><img src="stats/title-stack.svg" alt="Tech Stack" width="290"></picture></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="stats/stack-1-light.svg"><img src="stats/stack-1.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Node.js, Express, Supabase and PostgreSQL" width="440" align="top"></picture><br><picture><source media="(prefers-color-scheme: light)" srcset="stats/stack-2-light.svg"><img src="stats/stack-2.svg" alt="MySQL, Firebase, Prisma, Git, Linux, Figma, Vercel, Rust, Unity and C#" width="440" align="top"></picture>
@@ -21,13 +21,13 @@ Always open to collaboration, full-time opportunities and new challenges that pu
 <br>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="stats/overview-light.svg"><img src="stats/overview.svg" alt="Contributions, active days and streaks in the last year" width="554"></picture><br><br>
-  <picture><source media="(prefers-color-scheme: light)" srcset="stats/languages-light.svg"><img src="stats/languages.svg" alt="My most used languages" width="554"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/drum-light.svg"><img src="stats/drum.svg" alt="My contribution calendar turning like a drum" width="48%"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="stats/city-light.svg"><img src="stats/city.svg" alt="My contributions as a city, with my streaks" width="48%"></picture><br><br>
+  <picture><source media="(prefers-color-scheme: light)" srcset="stats/ring-light.svg"><img src="stats/ring.svg" alt="My most used languages" width="554"></picture>
 </p>
 
 <br>
 
-## Portfolio Preview
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="stats/title-portfolio-light.svg"><img src="stats/title-portfolio.svg" alt="Portfolio Preview" width="290"></picture></p>
 
 [![Portfolio Preview](./Portfolio.png)](https://portafolio-seven-iota-56.vercel.app/)
 

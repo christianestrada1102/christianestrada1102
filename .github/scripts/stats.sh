@@ -28,8 +28,11 @@ LINKS="links=LinkedIn=https://www.linkedin.com/in/christian-estrada-a59130386/, 
 get current "name=</> CodeByNas"
 get dock:stack-1 "stack=typescript, javascript, react, next.js, vite, tailwind, node.js, express, supabase, postgresql"
 get dock:stack-2 "stack=mysql, firebase, prisma, git, linux, figma, vercel, rust, unity, c#"
-get overview
-get languages
+get brackets:title-stack "text=Tech Stack"
+get brackets:title-portfolio "text=Portfolio Preview"
+get drum
+get city
+get ring
 get icon-linkedin "$LINKS"
 get icon-x "$LINKS"
 get icon-instagram "$LINKS"
