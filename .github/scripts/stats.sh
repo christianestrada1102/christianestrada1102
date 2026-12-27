@@ -22,9 +22,9 @@ get() {
 }
 LINKS="links=LinkedIn=https://www.linkedin.com/in/christian-estrada-a59130386/, X=https://x.com/CodeByNAS, Instagram=https://www.instagram.com/christian_estrada1102/"
 get assemble "name=CodeByNas"
-get streak
-get donut
-get rings
+get blocks
+get months
+get mix
 get button-linkedin "$LINKS"
 get button-x "$LINKS"
 get button-instagram "$LINKS"
